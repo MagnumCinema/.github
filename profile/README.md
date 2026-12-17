@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://magnumcinema.com"><img alt="Website" src="https://img.shields.io/badge/magnumcinema.com-Watch%20now-d4a640?style=for-the-badge&labelColor=14161c"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.magnum.cinema"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Android-14161c?style=for-the-badge&logo=googleplay&logoColor=white"></a>
+  <a href="https://magnumcinema.com"><img alt="Website" src="https://img.shields.io/badge/Watch%20now-magnumcinema.com-d4a640?style=for-the-badge&labelColor=14161c"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.magnum.cinema"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-14161c?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://t.me/MagnumCinemaoff"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-14161c?style=for-the-badge&logo=telegram&logoColor=white"></a>
   <a href="https://discord.gg/xWu74n3sPh"><img alt="Discord" src="https://img.shields.io/badge/Discord-14161c?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="https://www.instagram.com/magnumcinema.off"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-14161c?style=for-the-badge&logo=instagram&logoColor=white"></a>
